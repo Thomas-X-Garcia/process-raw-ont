@@ -1,0 +1,136 @@
+# process-raw-ont .gitignore
+# Author: Thomas X. Garcia, PhD, HCLD
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+*.cover
+.coverage.*
+
+# Virtual Environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+process_raw_*.log
+logs/
+log/
+
+# Data files (ONT specific)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.fast5
+*.pod5
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+tmp/
+
+# Output directories
+MERGED_fastq/
+merged_fastq/
+output/
+results/
+
+# Test data
+test_data/
+test_output/
+test_runs/
+
+# Configuration files with sensitive data
+config.local.yml
+config.local.json
+*.local.conf
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Performance profiling
+*.prof
+*.pstats
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pylint
+.pylintrc
+
+# Coverage reports
+coverage.xml
+*.cover
+
+# pytest
+.pytest_cache/
+
+# Benchmarking
+benchmark_results/
+*.benchmark
+
+# Custom ignore patterns for production
+production_config/
+credentials/
+*.key
+*.pem
+*.crt
